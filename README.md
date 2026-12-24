@@ -125,10 +125,6 @@ Flipkart leads in revenue, customer satisfaction, category dominance, and region
 ________________________________________
 
 Prepared by
-👤 Mahalakshmi K
-
-🎯 Data Analyst | SQL | Power BI | DAX | Excel |Tableau
-
-📧 Email:mahalakshmik091101@gmail.com
+👤 Ritesh Vishwakarma
 
 
