@@ -65,15 +65,6 @@ ________________________________________
 
 •	Delivery Range: 5.41 – 5.63 days
 ________________________________________
-
-📸 Dashboard Preview
-
-<"C:\Users\User\Desktop\Amazon-vs-Flipkart-Sales-Dashboard-Analysis-Power-Bi\Amazon.png" />
-
-
-<img width="1121" height="648" alt="Amazon" src="https://github.com/user-attachments/assets/cf5467bb-5a22-4ea3-8e8b-eebffce74dc2" />
-
-
 ________________________________________
 
 📈 Key Business Insights 
